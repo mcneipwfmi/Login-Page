@@ -1,0 +1,237 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #17145e 0%, #4436a8 48%, #a13c91 100%);
+}
+
+/* Decorative background shapes */
+.background-shape {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(1px);
+    pointer-events: none;
+}
+
+.shape-one {
+    width: 330px;
+    height: 330px;
+    top: -100px;
+    left: -80px;
+    background: linear-gradient(135deg, #ffbd69, #ff6b8a);
+    opacity: .85;
+}
+
+.shape-two {
+    width: 420px;
+    height: 420px;
+    right: -130px;
+    bottom: -170px;
+    background: linear-gradient(135deg, #35d6c5, #3478df);
+    opacity: .8;
+}
+
+.shape-three {
+    width: 170px;
+    height: 170px;
+    right: 16%;
+    top: 9%;
+    background: linear-gradient(135deg, #f6d365, #fda085);
+    opacity: .75;
+}
+
+.login-card {
+    position: relative;
+    z-index: 1;
+    width: 420px;
+    max-width: 100%;
+    padding: 42px 40px;
+    border: 1px solid rgba(255, 255, 255, .55);
+    border-radius: 22px;
+    background: rgba(255, 255, 255, .94);
+    box-shadow: 0 24px 70px rgba(18, 14, 70, .28);
+    backdrop-filter: blur(12px);
+}
+
+.logo {
+    width: 58px;
+    height: 58px;
+    margin: 0 auto 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #5145cd, #a13c91);
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    box-shadow: 0 8px 20px rgba(81, 69, 205, .25);
+}
+
+h1 {
+    color: #24204f;
+    text-align: center;
+    font-size: 29px;
+    margin-bottom: 9px;
+}
+
+.subtitle {
+    color: #85839b;
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 32px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 9px;
+    color: #393653;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.input-group input {
+    width: 100%;
+    height: 49px;
+    padding: 0 14px;
+    border: 1px solid #deddec;
+    border-radius: 9px;
+    outline: none;
+    background: #faf9ff;
+    color: #29264a;
+    font-size: 14px;
+    transition: .25s;
+}
+
+.input-group input::placeholder {
+    color: #aaa8ba;
+}
+
+.input-group input:focus {
+    border-color: #6557d2;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(101, 87, 210, .12);
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin: 4px 0 25px;
+    font-size: 12px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #77748d;
+}
+
+.remember input {
+    accent-color: #6557d2;
+}
+
+.options a,
+.signup a {
+    color: #6557d2;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.options a:hover,
+.signup a:hover {
+    color: #a13c91;
+    text-decoration: underline;
+}
+
+button {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(100deg, #5145cd, #9145b5);
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 8px 18px rgba(81, 69, 205, .22);
+    transition: .25s;
+}
+
+button span {
+    font-size: 20px;
+    transition: transform .25s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 23px rgba(81, 69, 205, .3);
+    background: linear-gradient(100deg, #4035b4, #81349f);
+}
+
+button:hover span {
+    transform: translateX(4px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+.signup {
+    margin-top: 27px;
+    color: #85839b;
+    text-align: center;
+    font-size: 13px;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 16px;
+    }
+
+    .login-card {
+        padding: 34px 24px;
+        border-radius: 18px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .shape-one {
+        width: 220px;
+        height: 220px;
+    }
+
+    .shape-two {
+        width: 260px;
+        height: 260px;
+    }
+
+    .shape-three {
+        width: 110px;
+        height: 110px;
+        right: 8%;
+    }
+}
